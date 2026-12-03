@@ -17,6 +17,7 @@ const NAV_LINKS: NavLink[] = [
     href: '/tools',
     label: 'TOOLS',
     children: [
+      { href: '/tools/indice-benessere-finanziario', label: 'Indice del benessere finanziario' },
       { href: '/tools/interesse-composto', label: 'Interesse composto e PAC' },
       { href: '/tools/piano-di-decumulo', label: 'Piano di decumulo' },
     ],

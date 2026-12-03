@@ -91,7 +91,7 @@ export default function Testimonials() {
             Vuoi misurare gratuitamente la tua consapevolezza finanziaria?
           </h3>
           <a
-            href="/icef/"
+            href="/tools/indice-benessere-finanziario"
             className="inline-flex items-center gap-3 bg-gradient-to-b from-[#fde68a] to-[#f59e0b] text-navy px-10 py-4 rounded-md font-bold text-lg shadow-lg hover:scale-105 transition-transform"
           >
             Fai il test gratuito

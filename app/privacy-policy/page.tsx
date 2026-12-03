@@ -18,7 +18,7 @@ export default function PrivacyPolicyPage() {
           <h1 className="font-oswald text-4xl md:text-5xl font-bold uppercase mb-4 tracking-tight text-navy">
             Privacy Policy
           </h1>
-          <p className="text-gray-500 text-sm mb-16">Ultimo aggiornamento: settembre 2026</p>
+          <p className="text-gray-500 text-sm mb-16">Ultimo aggiornamento: dicembre 2026</p>
 
           <div className="space-y-12 text-gray-700 leading-relaxed">
             <div>
@@ -38,9 +38,9 @@ export default function PrivacyPolicyPage() {
             <div>
               <h2 className="font-oswald text-2xl font-bold uppercase mb-4 text-navy">2. Natura del sito e dei dati trattati</h2>
               <p className="text-justify hyphens-auto mb-4">
-                Questo sito è realizzato come sito statico e non dispone di un proprio server o database per la
-                raccolta e la conservazione di dati personali. Non sono presenti moduli di contatto che inviano
-                dati a un server del sito.
+                Questo sito è realizzato come sito statico e non dispone di un proprio database. L&apos;unico modulo
+                che raccoglie dati personali è quello del test &ldquo;Indice del benessere finanziario&rdquo;,
+                descritto nel dettaglio al punto 3-bis.
               </p>
               <p className="text-justify hyphens-auto">
                 Quando l&apos;utente decide di contattare Antonio Tritto tramite email, telefono, WhatsApp, oppure
@@ -62,14 +62,51 @@ export default function PrivacyPolicyPage() {
               </p>
             </div>
 
+            <div id="quiz" className="scroll-mt-28">
+              <h2 className="font-oswald text-2xl font-bold uppercase mb-4 text-navy">
+                3-bis. Test &ldquo;Indice del benessere finanziario&rdquo;
+              </h2>
+              <p className="text-justify hyphens-auto mb-4">
+                Chi completa il test e decide di ricevere il report compila un modulo con nome, cognome ed email.
+                Insieme a questi dati vengono registrate le risposte date al questionario, il punteggio ottenuto,
+                la data e l&apos;ora dell&apos;invio e le scelte espresse sulle caselle di consenso. Le risposte
+                del questionario, senza nome ed email, restano invece solo nel browser dell&apos;utente e non
+                vengono inviate se il modulo non viene compilato.
+              </p>
+              <ul className="space-y-2 list-disc pl-5 mb-4">
+                <li>
+                  <strong>Invio del report e risposta alla richiesta</strong>: base giuridica è la richiesta
+                  dell&apos;interessato (art. 6.1.b GDPR). Il conferimento è necessario per ricevere il report.
+                </li>
+                <li>
+                  <strong>Comunicazioni sui servizi di consulenza</strong>: solo se l&apos;utente spunta la casella
+                  facoltativa dedicata; base giuridica è il consenso (art. 6.1.a GDPR), revocabile in qualsiasi
+                  momento scrivendo all&apos;indirizzo indicato al punto 1, senza conseguenze sull&apos;invio del
+                  report.
+                </li>
+              </ul>
+              <p className="text-justify hyphens-auto mb-4">
+                I dati vengono trasmessi in modo cifrato attraverso l&apos;infrastruttura Cloudflare e salvati in
+                un foglio di calcolo Google Sheets ad accesso riservato al Titolare. Google opera come fornitore
+                del servizio (responsabile del trattamento). I dati non vengono ceduti né venduti a terzi.
+              </p>
+              <p className="text-justify hyphens-auto">
+                I dati del test sono conservati per 24 mesi dall&apos;invio, salvo l&apos;instaurazione di un
+                rapporto professionale, la revoca del consenso o una richiesta di cancellazione, che vengono
+                gestite senza ritardo.
+              </p>
+            </div>
+
             <div>
               <h2 className="font-oswald text-2xl font-bold uppercase mb-4 text-navy">4. Servizi di terze parti utilizzati dal sito</h2>
               <p className="text-justify hyphens-auto mb-4">
-                Il sito si appoggia ai seguenti servizi di terze parti, ciascuno operante come autonomo titolare
-                del trattamento per i dati raccolti nell&apos;ambito del proprio servizio:
+                Il sito si appoggia ai seguenti servizi di terze parti. Cloudflare e Google, per i dati del test,
+                agiscono come fornitori del Titolare; gli altri operano come autonomi titolari del trattamento
+                per i dati raccolti nell&apos;ambito del proprio servizio:
               </p>
               <ul className="space-y-2 list-disc pl-5">
-                <li><strong>Cloudflare</strong> — hosting ed erogazione del sito</li>
+                <li><strong>Cloudflare</strong> — hosting ed erogazione del sito, inoltro dei dati del modulo del test</li>
+                <li><strong>Google (Google Sheets)</strong> — archiviazione dei dati inviati con il modulo del test (punto 3-bis)</li>
                 <li><strong>Calendly</strong> — gestione delle prenotazioni di appuntamenti (link esterno)</li>
                 <li><strong>Spotify</strong> — riproduzione degli episodi del podcast (attivata solo su richiesta dell&apos;utente, previo consenso ai cookie di terze parti)</li>
                 <li><strong>YouTube</strong> — eventuale riproduzione di contenuti video (attivata solo su richiesta dell&apos;utente)</li>

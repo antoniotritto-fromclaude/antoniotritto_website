@@ -1,17 +1,24 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { TrendingUp, Hourglass } from 'lucide-react';
+import { TrendingUp, Hourglass, Gauge } from 'lucide-react';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 
 export const metadata: Metadata = {
-  title: 'Tools: calcolatori finanziari gratuiti',
+  title: 'Tools: test e calcolatori finanziari gratuiti',
   description:
-    'Calcolatori finanziari gratuiti di Antonio Tritto: interesse composto e piano di accumulo (PAC), piano di decumulo. Numeri chiari e grafici per capire come lavora il tuo denaro.',
+    'Strumenti finanziari gratuiti di Antonio Tritto: test dell’indice del benessere finanziario, calcolatore di interesse composto e PAC, piano di decumulo. Numeri chiari e grafici per capire come lavora il tuo denaro.',
   alternates: { canonical: '/tools' },
 };
 
 const TOOLS = [
+  {
+    href: '/tools/indice-benessere-finanziario',
+    titolo: 'Indice del benessere finanziario',
+    testo:
+      'Undici domande, tre minuti, un tachimetro che non mente: scopri a che punto sei in 6 aree della tua vita finanziaria.',
+    icona: <Gauge className="w-10 h-10 text-amber-500" />,
+  },
   {
     href: '/tools/interesse-composto',
     titolo: 'Interesse composto e PAC',
@@ -40,11 +47,11 @@ export default function ToolsPage() {
             Tools
           </h1>
           <p className="text-xl md:text-2xl font-light text-gray-700 mb-8 text-center max-w-3xl mx-auto">
-            Due calcolatori per dare un volto ai numeri: come cresce un investimento e quanto dura un capitale.
+            Strumenti gratuiti per dare un volto ai numeri: quanto è solida la tua situazione, come cresce un investimento, quanto dura un capitale.
           </p>
           <div className="w-24 h-1 bg-amber-500 mx-auto mb-16" />
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {TOOLS.map((t) => (
               <Link
                 key={t.href}
@@ -57,7 +64,7 @@ export default function ToolsPage() {
                 </h2>
                 <p className="text-gray-600 leading-relaxed font-light mb-6 flex-1">{t.testo}</p>
                 <span className="font-bold text-navy uppercase text-sm tracking-wider group-hover:text-amber-600 transition-colors">
-                  Apri il calcolatore →
+                  Apri lo strumento →
                 </span>
               </Link>
             ))}
