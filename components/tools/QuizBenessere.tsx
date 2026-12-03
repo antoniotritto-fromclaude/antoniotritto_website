@@ -262,6 +262,8 @@ export default function QuizBenessere() {
 
           <AnalisiAree risultato={risultato} sbloccata={inviato} />
 
+          {inviato && <RiepilogoRisposte risposte={risposte} />}
+
           {inviato ? (
             <div className="rounded-xl bg-navy text-white p-8 md:p-10 text-center" role="status">
               <div className="w-14 h-14 rounded-full bg-amber-500 flex items-center justify-center mx-auto mb-5">
@@ -341,6 +343,31 @@ function AnalisiAree({ risultato, sbloccata }: { risultato: Risultato; sbloccata
           <p className="text-sm text-gray-600 max-w-sm">Inserisci i tuoi dati qui sotto per sbloccare il risultato di ogni area.</p>
         </div>
       )}
+    </div>
+  );
+}
+
+// ---------------------------------------------------------------------------
+// Riepilogo delle risposte (senza punteggi)
+// ---------------------------------------------------------------------------
+
+function RiepilogoRisposte({ risposte }: { risposte: Risposte }) {
+  return (
+    <div className="bg-white border border-gray-200 rounded-xl shadow-sm p-6 md:p-10">
+      <h3 className="font-oswald text-2xl font-bold uppercase text-navy mb-6">Le tue risposte</h3>
+      <ol className="space-y-5">
+        {DOMANDE.map((d, i) => (
+          <li key={d.id} className="flex gap-4">
+            <span className="shrink-0 w-8 h-8 rounded-full bg-navy text-amber-500 font-bold text-sm flex items-center justify-center">
+              {i + 1}
+            </span>
+            <div>
+              <p className="font-medium text-navy">{d.testo}</p>
+              <p className="text-gray-600 mt-1">{d.opzioni[risposte[d.id]]?.testo}</p>
+            </div>
+          </li>
+        ))}
+      </ol>
     </div>
   );
 }

@@ -87,8 +87,9 @@ export default function PrivacyPolicyPage() {
               </ul>
               <p className="text-justify hyphens-auto mb-4">
                 I dati vengono trasmessi in modo cifrato attraverso l&apos;infrastruttura Cloudflare e salvati in
-                un foglio di calcolo Google Sheets ad accesso riservato al Titolare. Google opera come fornitore
-                del servizio (responsabile del trattamento). I dati non vengono ceduti né venduti a terzi.
+                un foglio di calcolo Google Sheets ad accesso riservato al Titolare. Il report viene inviato
+                all&apos;indirizzo indicato tramite l&apos;account di posta Google del Titolare. Google opera come
+                fornitore del servizio (responsabile del trattamento). I dati non vengono ceduti né venduti a terzi.
               </p>
               <p className="text-justify hyphens-auto">
                 I dati del test sono conservati per 24 mesi dall&apos;invio, salvo l&apos;instaurazione di un

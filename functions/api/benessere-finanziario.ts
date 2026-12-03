@@ -88,6 +88,7 @@ export async function onRequestPost({ request, env }: Contesto): Promise<Respons
     email,
     totalScore: risultato.punteggio,
     verdict: risultato.verdetto.etichetta,
+    messaggioVerdetto: risultato.verdetto.messaggio,
     areaScores,
     consensoMarketing: dati.marketing === true,
     risposte: Object.fromEntries(DOMANDE.map((d) => [d.testo, d.opzioni[risposte[d.id]].testo])),
