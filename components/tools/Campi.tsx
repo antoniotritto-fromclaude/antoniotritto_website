@@ -141,21 +141,45 @@ export function Avvertenza({ children }: { children: React.ReactNode }) {
   );
 }
 
-export function AltriTools({ corrente }: { corrente: 'interesse' | 'decumulo' }) {
-  const altro =
-    corrente === 'interesse'
-      ? { href: '/tools/piano-di-decumulo', titolo: 'Piano di decumulo', testo: 'Scopri per quanti anni il tuo capitale può sostenere un prelievo annuo.' }
-      : { href: '/tools/interesse-composto', titolo: 'Interesse composto e PAC', testo: 'Guarda come cresce un investimento nel tempo, con o senza versamenti periodici.' };
+const TOOLS = [
+  {
+    id: 'interesse',
+    href: '/tools/interesse-composto',
+    titolo: 'Interesse composto e PAC',
+    testo: 'Guarda come cresce un investimento nel tempo, con o senza versamenti periodici.',
+  },
+  {
+    id: 'decumulo',
+    href: '/tools/piano-di-decumulo',
+    titolo: 'Piano di decumulo',
+    testo: 'Scopri per quanti anni il tuo capitale può sostenere un prelievo annuo.',
+  },
+  {
+    id: 'benessere',
+    href: '/tools/indice-benessere-finanziario',
+    titolo: 'Indice del benessere finanziario',
+    testo: 'Tre minuti di sincerità: scopri a che punto sei in 6 aree della tua vita finanziaria.',
+  },
+] as const;
+
+export function AltriTools({ corrente }: { corrente: (typeof TOOLS)[number]['id'] }) {
   return (
-    <Link
-      href={altro.href}
-      className="mt-16 block rounded-lg bg-navy text-white p-8 hover:bg-[#121c3d] transition-colors group"
-    >
-      <p className="text-xs uppercase tracking-[0.3em] text-amber-500 font-bold mb-2">Prova anche</p>
-      <p className="font-oswald text-2xl font-bold uppercase mb-2 group-hover:text-amber-400 transition-colors">
-        {altro.titolo} →
-      </p>
-      <p className="text-gray-300">{altro.testo}</p>
-    </Link>
+    <div className="mt-16">
+      <p className="text-xs uppercase tracking-[0.3em] text-amber-600 font-bold mb-4">Prova anche</p>
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+        {TOOLS.filter((t) => t.id !== corrente).map((t) => (
+          <Link
+            key={t.id}
+            href={t.href}
+            className="block rounded-lg bg-navy text-white p-8 hover:bg-[#121c3d] transition-colors group"
+          >
+            <p className="font-oswald text-2xl font-bold uppercase mb-2 group-hover:text-amber-400 transition-colors">
+              {t.titolo} →
+            </p>
+            <p className="text-gray-300">{t.testo}</p>
+          </Link>
+        ))}
+      </div>
+    </div>
   );
 }
