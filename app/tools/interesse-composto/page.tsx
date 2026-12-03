@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import PaginaTool, { type Domanda } from '@/components/tools/PaginaTool';
 import CalcolatoreInteresse from '@/components/tools/CalcolatoreInteresse';
+import ConfrontoInflazione from '@/components/tools/ConfrontoInflazione';
 import { AltriTools, Avvertenza } from '@/components/tools/Campi';
 
 const TITOLO = 'Calcolatore interesse composto e PAC';
@@ -16,6 +17,8 @@ export const metadata: Metadata = {
     'piano di accumulo',
     'simulatore investimento',
     'interesse semplice e composto',
+    'inflazione potere d\'acquisto',
+    'quanto perdo tenendo i soldi sul conto',
   ],
   alternates: { canonical: '/tools/interesse-composto' },
   openGraph: {
@@ -40,6 +43,11 @@ const DOMANDE: Domanda[] = [
     domanda: 'Cosa significa “periodicità calcolo interessi”?',
     risposta:
       'Indica ogni quanto gli interessi maturati vengono aggiunti al capitale (capitalizzazione). Più è frequente, più l’interesse effettivo annuo cresce: un 5% capitalizzato mensilmente equivale a circa il 5,12% annuo.',
+  },
+  {
+    domanda: 'Quanto perdo tenendo i soldi fermi sul conto corrente?',
+    risposta:
+      'Il saldo resta uguale, ma l’inflazione erode il potere d’acquisto. Con un’inflazione media del 2,5% annuo, 10.000 € lasciati fermi valgono come circa 9.756 € di oggi dopo un anno e come circa 7.812 € dopo dieci anni: oltre un quinto in meno.',
   },
   {
     domanda: 'Il risultato tiene conto di tasse, costi e inflazione?',
@@ -73,6 +81,8 @@ export default function InteresseCompostoPage() {
       }
     >
       <CalcolatoreInteresse />
+
+      <ConfrontoInflazione />
 
       <Avvertenza>
         Il calcolo che viene sviluppato è solo a scopo indicativo, lo strumento funziona con lo stesso
