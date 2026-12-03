@@ -1,0 +1,71 @@
+import type { Metadata } from 'next';
+import Link from 'next/link';
+import { TrendingUp, Hourglass } from 'lucide-react';
+import Navbar from '@/components/Navbar';
+import Footer from '@/components/Footer';
+
+export const metadata: Metadata = {
+  title: 'Tools: calcolatori finanziari gratuiti',
+  description:
+    'Calcolatori finanziari gratuiti di Antonio Tritto: interesse composto e piano di accumulo (PAC), piano di decumulo. Numeri chiari e grafici per capire come lavora il tuo denaro.',
+  alternates: { canonical: '/tools' },
+};
+
+const TOOLS = [
+  {
+    href: '/tools/interesse-composto',
+    titolo: 'Interesse composto e PAC',
+    testo:
+      'Quanto può valere domani il denaro che investi oggi? Aggiungi un versamento periodico e guarda la palla di neve crescere, anno dopo anno.',
+    icona: <TrendingUp className="w-10 h-10 text-amber-500" />,
+  },
+  {
+    href: '/tools/piano-di-decumulo',
+    titolo: 'Piano di decumulo',
+    testo:
+      'Hai un capitale e vuoi trasformarlo in un reddito? Scopri per quanti anni può sostenere il prelievo che hai in mente, e quando arriva a zero.',
+    icona: <Hourglass className="w-10 h-10 text-amber-500" />,
+  },
+];
+
+export default function ToolsPage() {
+  return (
+    <main className="min-h-screen flex flex-col bg-white">
+      <Navbar />
+
+      <section className="pt-20 md:pt-28 pb-24 bg-white">
+        <div className="max-w-5xl mx-auto px-6 lg:px-12">
+          <p className="text-gray-500 uppercase tracking-widest font-medium mb-4 text-center">Strumenti gratuiti</p>
+          <h1 className="font-oswald text-5xl md:text-6xl font-bold uppercase leading-[1.05] mb-6 text-navy text-center">
+            Tools
+          </h1>
+          <p className="text-xl md:text-2xl font-light text-gray-700 mb-8 text-center max-w-3xl mx-auto">
+            Due calcolatori per dare un volto ai numeri: come cresce un investimento e quanto dura un capitale.
+          </p>
+          <div className="w-24 h-1 bg-amber-500 mx-auto mb-16" />
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            {TOOLS.map((t) => (
+              <Link
+                key={t.href}
+                href={t.href}
+                className="group bg-white p-10 rounded-xl shadow-sm hover:shadow-lg transition-all border border-gray-100 flex flex-col"
+              >
+                <div className="mb-6">{t.icona}</div>
+                <h2 className="font-oswald text-2xl font-bold uppercase mb-3 text-navy group-hover:text-amber-600 transition-colors">
+                  {t.titolo}
+                </h2>
+                <p className="text-gray-600 leading-relaxed font-light mb-6 flex-1">{t.testo}</p>
+                <span className="font-bold text-navy uppercase text-sm tracking-wider group-hover:text-amber-600 transition-colors">
+                  Apri il calcolatore →
+                </span>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <Footer />
+    </main>
+  );
+}

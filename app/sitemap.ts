@@ -9,6 +9,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/libro` },
     { url: `${SITE_URL}/newsletter` },
     { url: `${SITE_URL}/podcast` },
+    { url: `${SITE_URL}/tools` },
+    { url: `${SITE_URL}/tools/interesse-composto` },
+    { url: `${SITE_URL}/tools/piano-di-decumulo` },
     { url: `${SITE_URL}/privacy-policy` },
     { url: `${SITE_URL}/cookie-policy` },
   ];
