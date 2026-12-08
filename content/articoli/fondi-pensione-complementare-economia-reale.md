@@ -1,9 +1,12 @@
 ---
 titolo: I fondi pensione complementare e l'economia reale
-descrizione: Perché pensare subito a un fondo pensione complementare e come funzionano i fondi che investono nell'economia reale: private equity, venture capital e private debt.
+descrizione: Perché iniziare presto un fondo pensione complementare e come funzionano i fondi che investono nell'economia reale: private equity e private debt.
 data: 2023-11-14
 domanda: Conviene aprire un fondo pensione complementare?
 risposta: Per chi oggi ha meno di 35 anni le stime indicano una pensione intorno ai 74 anni e un assegno di circa 1.100 euro netti al mese, vicino alla soglia di povertà. Un fondo pensione complementare, alimentato con versamenti mensili e con il TFR, serve proprio a colmare questa distanza.
+titoloSeo: Fondi pensione ed economia reale
+correlati: mercati-privati, interesse-composto-piano-di-accumulo
+strumento: /tools/piano-di-decumulo
 ---
 Questa estate, mentre il meteo ci regalava giornate serene e rilassanti, mi è capitato di leggere un'inchiesta pubblicata su **Il Sole 24 Ore**, che ha affrontato in modo duro il futuro delle pensioni degli italiani sotto i 35 anni. L'articolo mette in evidenza un aspetto preoccupante: un giovane under 35, che versa contributi oggi si troverà a raggiungere l'età pensionabile a **74 anni**, con una pensione mensile lorda di circa 1500€ (equivalenti a circa 1100€ netti) – una cifra che si avvicina pericolosamente alla soglia di povertà.
 

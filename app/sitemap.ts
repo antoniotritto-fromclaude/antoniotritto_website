@@ -5,10 +5,12 @@ import { ARTICOLI } from '@/lib/articoli';
 export const dynamic = 'force-static';
 
 export default function sitemap(): MetadataRoute.Sitemap {
+  // Data dell'ultimo articolo: cambia la home ("Ultimi articoli") e /newsletter.
+  const ultimoArticolo = ARTICOLI.map((a) => a.aggiornato ?? a.data).sort().at(-1);
   return [
-    { url: `${SITE_URL}/` },
+    { url: `${SITE_URL}/`, lastModified: ultimoArticolo },
     { url: `${SITE_URL}/libro` },
-    { url: `${SITE_URL}/newsletter` },
+    { url: `${SITE_URL}/newsletter`, lastModified: ultimoArticolo },
     { url: `${SITE_URL}/podcast` },
     { url: `${SITE_URL}/tools` },
     { url: `${SITE_URL}/tools/indice-benessere-finanziario` },

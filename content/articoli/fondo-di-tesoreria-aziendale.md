@@ -1,9 +1,11 @@
 ---
 titolo: Il fondo di tesoreria aziendale
-descrizione: Perché un'impresa dovrebbe avere un fondo di tesoreria, quanta liquidità accantonare e come costruirlo: flussi di cassa, credito bancario e tutela dei creditori.
+descrizione: Perché un'impresa dovrebbe avere un fondo di tesoreria, quanta liquidità accantonare e come costruirlo tra flussi di cassa e credito bancario.
 data: 2025-05-31
 domanda: Quanta liquidità dovrebbe tenere un'azienda nel fondo di tesoreria?
 risposta: Un riferimento diffuso è tenere liquidità sufficiente a coprire dai tre ai sei mesi di spese operative, facilmente e rapidamente accessibile. La cifra giusta però dipende dalla stagionalità e dai flussi di cassa di ogni azienda, che vanno analizzati prima di decidere.
+titoloSeo: Fondo di tesoreria aziendale: a cosa serve
+correlati: holding-protezione-familiare, mercati-privati
 ---
 C'è un insegnamento che un mio caro amico imprenditore, anziano, mi ripeteva con la costanza di un mantra: "Il denaro è come l'acqua, amico mio, quando scorre sempre dimentichi la sua importanza, ma quando manca, capisci che era tutto". Oggi, mentre osservo il panorama imprenditoriale italiano, sul quale spirano venti di incertezza, ripenso a quelle parole e alla necessità, più urgente che mai, di costruire quelle dighe finanziarie che tecnicamente vengono chiamati **fondi di tesoreria**.
 

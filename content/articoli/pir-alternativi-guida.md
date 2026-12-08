@@ -1,9 +1,11 @@
 ---
 titolo: I PIR alternativi: una breve guida
-descrizione: Cosa sono i PIR alternativi, come si costituiscono, i limiti di 300.000 euro l'anno e 1,5 milioni in cinque anni, i vincoli di portafoglio e i vantaggi fiscali.
+descrizione: Cosa sono i PIR alternativi, i limiti di 300.000 euro l'anno e 1,5 milioni in cinque anni, i vincoli di portafoglio e i vantaggi fiscali.
 data: 2023-10-10
 domanda: Cosa sono i PIR alternativi e quanto si può investire?
 risposta: I PIR alternativi sono piani individuali di risparmio che investono soprattutto in fondi di private equity, venture capital e private debt, cioè in piccole e medie imprese italiane non quotate. Si possono versare fino a 300.000 euro l'anno e 1,5 milioni in cinque anni, e per avere i vantaggi fiscali l'investimento va mantenuto almeno cinque anni.
+titoloSeo: PIR alternativi: limiti e vantaggi fiscali
+correlati: mercati-privati, fondi-pensione-complementare-economia-reale
 ---
 **Scopriamo insieme i Piani Individuali di Risparmio Alternativi e la loro stretta connessione con il mondo degli investimenti in Economia Reale e nei mercati privati.**
 

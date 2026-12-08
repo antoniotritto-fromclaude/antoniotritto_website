@@ -1,9 +1,11 @@
 ---
 titolo: La Holding tra protezione familiare e visione imprenditoriale
-descrizione: A cosa serve una holding di famiglia: protezione del patrimonio, controllo delle partecipazioni, passaggio generazionale e governance. Il caso TIP di Giovanni Tamburi.
+descrizione: A cosa serve una holding di famiglia: protezione del patrimonio, controllo delle partecipazioni, passaggio generazionale e governance.
 data: 2025-03-04
 domanda: A cosa serve una holding di famiglia?
 risposta: Una holding separa il patrimonio personale da quello d'investimento e tiene sotto un'unica regia le partecipazioni nelle società di famiglia. È anche lo strumento con cui pianificare il passaggio generazionale, distribuendo le quote agli eredi senza frammentare il potere decisionale.
+titoloSeo: Holding di famiglia: a cosa serve
+correlati: caso-gucci-passaggio-generazionale, societa-fiduciaria, family-office
 ---
 Nell'articolo di oggi voglio parlare di uno strumento che è conosciuto da molti e che spesso genera diversi dibattiti tra gli addetti ai lavori per il suo utilizzo: la **Holding**. L'istituto della Holding è un autentico paradigma di conservazione e valorizzazione transgenerazionale del patrimonio e non un mero involucro societario. Un'architettura **giuridico-finanziaria** che, nell'era dell'incertezza sistemica, si erge quale baluardo contro la dispersione di quanto edificato attraverso decenni di impegno di una famiglia di professionisti o imprenditori.
 

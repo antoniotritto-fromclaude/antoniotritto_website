@@ -6,6 +6,7 @@ import Mission from '@/components/Mission';
 import Testimonials from '@/components/Testimonials';
 import PrivateBankingServices from '@/components/PrivateBankingServices';
 import About from '@/components/About';
+import UltimiArticoli from '@/components/UltimiArticoli';
 import Footer from '@/components/Footer';
 import JsonLd from '@/components/JsonLd';
 import { SITE_URL, UFFICI } from '@/lib/site';
@@ -68,6 +69,7 @@ export default function Home() {
       <Testimonials />
       <PrivateBankingServices />
       <About />
+      <UltimiArticoli />
       <Footer />
     </main>
   );
