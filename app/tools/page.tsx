@@ -3,6 +3,8 @@ import Link from 'next/link';
 import { TrendingUp, Hourglass, Gauge } from 'lucide-react';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
+import JsonLd from '@/components/JsonLd';
+import { SITE_URL } from '@/lib/site';
 
 export const metadata: Metadata = {
   title: 'Tools: test e calcolatori finanziari gratuiti',
@@ -36,8 +38,38 @@ const TOOLS = [
 ];
 
 export default function ToolsPage() {
+  const jsonLd = [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'CollectionPage',
+      name: 'Test e calcolatori finanziari gratuiti',
+      url: `${SITE_URL}/tools`,
+      inLanguage: 'it',
+      mainEntity: {
+        '@type': 'ItemList',
+        itemListElement: TOOLS.map((t, i) => ({
+          '@type': 'ListItem',
+          position: i + 1,
+          url: `${SITE_URL}${t.href}`,
+          name: t.titolo,
+        })),
+      },
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+        { '@type': 'ListItem', position: 2, name: 'Tools', item: `${SITE_URL}/tools` },
+      ],
+    },
+  ];
+
   return (
     <main className="min-h-screen flex flex-col bg-white">
+      {jsonLd.map((d, i) => (
+        <JsonLd key={i} data={d} />
+      ))}
       <Navbar />
 
       <section className="pt-20 md:pt-28 pb-24 bg-white">

@@ -4,6 +4,8 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import Link from 'next/link';
 import { ARTICOLI } from '@/lib/articoli';
+import JsonLd from '@/components/JsonLd';
+import { SITE_URL } from '@/lib/site';
 import { Calendar, ExternalLink, ArrowRight } from 'lucide-react';
 
 type CustomItem = {
@@ -27,8 +29,9 @@ async function getNewsletterFeed() {
 }
 
 export const metadata: Metadata = {
-  title: 'Newsletter',
-  description: 'Analisi di mercato, strategie di gestione patrimoniale e consigli dalla newsletter di Antonio Tritto su Substack.',
+  title: 'Articoli su patrimonio e investimenti',
+  description:
+    'Articoli e newsletter di Antonio Tritto, Private Banker: holding, family office, mercati privati, fondi pensione, PIR e interesse composto spiegati in chiaro.',
   alternates: { canonical: '/newsletter' },
 };
 
@@ -39,8 +42,39 @@ function dataIt(iso: string) {
 export default async function NewsletterPage() {
   const posts = await getNewsletterFeed();
 
+  const jsonLd = [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'CollectionPage',
+      name: 'Articoli e newsletter di Antonio Tritto',
+      url: `${SITE_URL}/newsletter`,
+      inLanguage: 'it',
+      author: { '@type': 'Person', name: 'Antonio Tritto', url: SITE_URL },
+      mainEntity: {
+        '@type': 'ItemList',
+        itemListElement: ARTICOLI.map((a, i) => ({
+          '@type': 'ListItem',
+          position: i + 1,
+          url: `${SITE_URL}/articoli/${a.slug}`,
+          name: a.titolo,
+        })),
+      },
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+        { '@type': 'ListItem', position: 2, name: 'Newsletter', item: `${SITE_URL}/newsletter` },
+      ],
+    },
+  ];
+
   return (
     <main className="min-h-screen flex flex-col bg-white">
+      {jsonLd.map((d, i) => (
+        <JsonLd key={i} data={d} />
+      ))}
       <Navbar />
       
       {/* Hero Section */}

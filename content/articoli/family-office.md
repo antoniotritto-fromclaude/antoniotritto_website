@@ -1,9 +1,11 @@
 ---
 titolo: Family Office: cos'è e come funziona in Italia
-descrizione: Cos'è un Family Office, la differenza tra Single e Multi-Family Office e quale patrimonio serve per crearne uno in Italia, con i dati dell'Osservatorio AIPB.
+descrizione: Cos'è un Family Office, la differenza tra Single e Multi-Family Office e quale patrimonio serve per crearne uno in Italia.
 data: 2024-09-14
 domanda: Che cos'è un Family Office e quando conviene?
 risposta: Il Family Office è la struttura che gestisce in modo unitario il patrimonio di una famiglia: investimenti, partecipazioni, immobili, ma anche pianificazione fiscale e successoria. In Italia un Single Family Office si giustifica in genere sopra i 50-100 milioni di euro; sotto quella soglia molte famiglie scelgono un Multi-Family Office, che divide i costi tra più nuclei.
+titoloSeo: Family Office: cos'è e come funziona
+correlati: holding-protezione-familiare, societa-fiduciaria, caso-gucci-passaggio-generazionale
 ---
 Se siete una famiglia di imprenditori, liberi professionisti, manager o sportivi, sicuramente avrete sentito parlare della figura del **Family Office**. Questa emerge come figura chiave per la gestione patrimoniale delle famiglie più facoltose. Questa struttura, che può operare al servizio di una singola famiglia **(Single Family Office)** o di più nuclei familiari **(Multi-Family Office)**, si sta affermando come punto di riferimento per la pianificazione e l'amministrazione delle ricchezze private di lungo termine, anche se nell'ultimo periodo sta diventando la figura cardine sulla quale ruota tutta la gestione mobiliare e immobiliare delle famiglie.
 

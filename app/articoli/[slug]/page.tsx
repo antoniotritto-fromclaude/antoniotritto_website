@@ -5,7 +5,8 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import JsonLd from '@/components/JsonLd';
 import CorpoArticolo from '@/components/CorpoArticolo';
-import { ARTICOLI, trovaArticolo } from '@/lib/articoli';
+import { ARTICOLI, NOMI_STRUMENTI, articoliCorrelati, trovaArticolo } from '@/lib/articoli';
+import SchedeArticoli from '@/components/articoli/SchedeArticoli';
 import { OG_IMAGES, SITE_URL } from '@/lib/site';
 
 export const dynamicParams = false;
@@ -19,7 +20,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const a = trovaArticolo(slug);
   if (!a) return {};
   return {
-    title: a.titolo,
+    title: a.titoloSeo ?? a.titolo,
     description: a.descrizione,
     alternates: { canonical: `/articoli/${a.slug}` },
     openGraph: {
@@ -48,7 +49,8 @@ export default async function ArticoloPage({ params }: { params: Promise<{ slug:
   if (!a) notFound();
 
   const url = `${SITE_URL}/articoli/${a.slug}`;
-  const autore = { '@type': 'Person', name: 'Antonio Tritto', url: SITE_URL };
+  const autore = { '@type': 'Person', name: 'Antonio Tritto', jobTitle: 'Private Banker', url: SITE_URL };
+  const correlati = articoliCorrelati(a);
   const jsonLd = [
     {
       '@context': 'https://schema.org',
@@ -119,6 +121,22 @@ export default async function ArticoloPage({ params }: { params: Promise<{ slug:
             <CorpoArticolo testo={a.corpo} />
           </div>
 
+          {a.strumento && (
+            <aside className="mt-14 rounded-lg bg-navy text-white p-8 md:flex md:items-center md:justify-between gap-6">
+              <div>
+                <p className="text-amber-400 uppercase tracking-widest text-xs font-bold mb-2">Fai i tuoi conti</p>
+                <p className="font-oswald text-2xl font-bold">{NOMI_STRUMENTI[a.strumento] ?? 'Prova il calcolatore'}</p>
+                <p className="text-gray-300 mt-1">Inserisci i tuoi numeri e guarda il risultato in un grafico.</p>
+              </div>
+              <Link
+                href={a.strumento}
+                className="mt-6 md:mt-0 inline-flex shrink-0 items-center rounded-md bg-amber-500 px-6 py-3 font-bold text-navy hover:bg-amber-400"
+              >
+                Apri il calcolatore
+              </Link>
+            </aside>
+          )}
+
           <div className="mt-16 rounded-lg bg-[#f8f9fa] p-8 text-center">
             <p className="font-oswald text-2xl font-bold uppercase text-navy mb-3">Vuoi parlarne per il tuo caso?</p>
             <p className="text-gray-700 mb-6">Il primo colloquio è gratuito e senza impegno.</p>
@@ -130,6 +148,15 @@ export default async function ArticoloPage({ params }: { params: Promise<{ slug:
             </Link>
           </div>
         </div>
+
+        {correlati.length > 0 && (
+          <section aria-labelledby="leggi-anche" className="max-w-6xl mx-auto px-6 lg:px-12 mt-20">
+            <h2 id="leggi-anche" className="font-oswald text-3xl font-bold uppercase text-navy mb-8">
+              Leggi anche
+            </h2>
+            <SchedeArticoli articoli={correlati} />
+          </section>
+        )}
       </article>
 
       <Footer />

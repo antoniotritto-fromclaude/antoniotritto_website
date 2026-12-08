@@ -3,6 +3,8 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import JsonLd from '@/components/JsonLd';
 import { SITE_URL } from '@/lib/site';
+import { articoliPerStrumento } from '@/lib/articoli';
+import SchedeArticoli from '@/components/articoli/SchedeArticoli';
 
 export interface Domanda {
   domanda: string;
@@ -40,6 +42,7 @@ export default function PaginaTool({
 }: Props) {
   const tutteLeDomande = domandaInEvidenza ? [domandaInEvidenza, ...domande] : domande;
   const url = `${SITE_URL}/tools/${slug}`;
+  const approfondimenti = articoliPerStrumento(`/tools/${slug}`);
   const jsonLd = [
     {
       '@context': 'https://schema.org',
@@ -116,6 +119,15 @@ export default function PaginaTool({
       <section className="pb-24 bg-white">
         <div className="max-w-5xl mx-auto px-6 lg:px-12">
           {children}
+
+          {approfondimenti.length > 0 && (
+            <section className="mt-20">
+              <h2 className="font-oswald text-2xl md:text-3xl font-bold uppercase tracking-tight text-navy mb-6">
+                Approfondimenti
+              </h2>
+              <SchedeArticoli articoli={approfondimenti} />
+            </section>
+          )}
 
           <section className="mt-20">
             <h2 className="font-oswald text-2xl md:text-3xl font-bold uppercase tracking-tight text-navy mb-6">

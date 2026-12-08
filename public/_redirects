@@ -8,6 +8,16 @@
 # qui sotto, perché Cloudflare applica la prima regola che corrisponde.
 /finanza/i-mercati-privati /articoli/mercati-privati 301
 /finanza/i-mercati-privati/ /articoli/mercati-privati 301
+/finanza/la-dinastia-mancata-il-caso-gucci /articoli/caso-gucci-passaggio-generazionale 301
+/finanza/la-dinastia-mancata-il-caso-gucci/ /articoli/caso-gucci-passaggio-generazionale 301
+/finanza/noleggio-leasing-acquisto-auto /articoli/noleggio-leasing-acquisto-auto 301
+/finanza/noleggio-leasing-acquisto-auto/ /articoli/noleggio-leasing-acquisto-auto 301
+/finanza/polizze-catastrofali /articoli/polizze-catastrofali 301
+/finanza/polizze-catastrofali/ /articoli/polizze-catastrofali 301
+/finanza/le-lezioni-di-business-dal-film-che-ha-rivoluzionato-il-capitalismothe-founder /articoli/the-founder-lezioni-di-business 301
+/finanza/le-lezioni-di-business-dal-film-che-ha-rivoluzionato-il-capitalismothe-founder/ /articoli/the-founder-lezioni-di-business 301
+/finanza/il-marchio-che-ha-cambiato-il-mondo-dello-sport-e-la-storia-di-nike /articoli/nike-michael-jordan-contratto 301
+/finanza/il-marchio-che-ha-cambiato-il-mondo-dello-sport-e-la-storia-di-nike/ /articoli/nike-michael-jordan-contratto 301
 /finanza /newsletter 301
 /finanza/ /newsletter 301
 /finanza/* /newsletter 301

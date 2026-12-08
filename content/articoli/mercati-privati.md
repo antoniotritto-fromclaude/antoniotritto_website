@@ -1,10 +1,12 @@
 ---
 titolo: I mercati privati: cosa sono e come investire
-descrizione: Cosa sono i mercati privati e gli investimenti alternativi: private equity, venture capital, private debt, infrastrutture e hedge fund, con vantaggi e premio per l'illiquidità.
+descrizione: Cosa sono i mercati privati: private equity, venture capital, private debt e infrastrutture, con vantaggi e premio per l'illiquidità.
 data: 2025-04-02
 vecchiUrl: /finanza/i-mercati-privati
 domanda: Cosa sono i mercati privati?
 risposta: I mercati privati sono gli investimenti in attività non quotate in Borsa: private equity, venture capital, private debt, infrastrutture e hedge fund. In cambio di tenere il capitale bloccato più a lungo offrono un premio per l'illiquidità e rendimenti poco legati all'andamento di azioni e obbligazioni.
+titoloSeo: Mercati privati: cosa sono e come investire
+correlati: pir-alternativi-guida, fondi-pensione-complementare-economia-reale
 ---
 **Gli investimenti alternativi o private markets stanno rivoluzionando il panorama finanziario, aprendo nuove opportunità per gli investitori ambiziosi e orientati al successo.**
 

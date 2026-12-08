@@ -1,9 +1,11 @@
 ---
 titolo: La società fiduciaria
-descrizione: Cos'è la società fiduciaria, come funziona il mandato fiduciario e a cosa serve: riservatezza, acquisizioni, immobili, passaggio generazionale e protezione del patrimonio.
+descrizione: Cos'è la società fiduciaria e come funziona il mandato fiduciario: riservatezza, immobili, passaggio generazionale e protezione del patrimonio.
 data: 2025-03-12
 domanda: A cosa serve una società fiduciaria?
 risposta: Una società fiduciaria intesta a proprio nome beni e partecipazioni che restano di proprietà del cliente, amministrandoli secondo le sue istruzioni e mantenendo riservata la sua identità. Si usa per acquisizioni societarie e immobiliari discrete, per pianificare il passaggio generazionale e per separare il patrimonio personale da quello professionale, sempre nel rispetto degli obblighi verso fisco e autorità.
+titoloSeo: Società fiduciaria: cos'è e come funziona
+correlati: holding-protezione-familiare, family-office
 ---
 La società Fiduciaria rappresenta un'architettura giuridica di straordinaria raffinatezza, capace di rispondere alle più sofisticate esigenze di riservatezza e protezione. Eppure, in un'epoca di complessa gestione dei patrimoni, questo strumento rimane curiosamente sottoutilizzato, quasi relegato a un cono d'ombra della pianificazione patrimoniale.
 
