@@ -79,8 +79,9 @@ export default async function ArticoloPage({ params }: { params: Promise<{ slug:
       '@type': 'BreadcrumbList',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
-        { '@type': 'ListItem', position: 2, name: 'Articoli', item: `${SITE_URL}/newsletter` },
-        { '@type': 'ListItem', position: 3, name: a.titolo, item: url },
+        { '@type': 'ListItem', position: 2, name: 'Newsletter', item: `${SITE_URL}/newsletter` },
+        { '@type': 'ListItem', position: 3, name: 'Articoli', item: `${SITE_URL}/newsletter#articoli` },
+        { '@type': 'ListItem', position: 4, name: a.titolo, item: url },
       ],
     },
   ];
@@ -97,7 +98,9 @@ export default async function ArticoloPage({ params }: { params: Promise<{ slug:
           <nav aria-label="Percorso" className="text-sm text-gray-500 mb-8">
             <Link href="/" className="hover:text-amber-600">Home</Link>
             <span className="mx-2">/</span>
-            <Link href="/newsletter" className="hover:text-amber-600">Articoli</Link>
+            <Link href="/newsletter" className="hover:text-amber-600">Newsletter</Link>
+            <span className="mx-2">/</span>
+            <Link href="/newsletter#articoli" className="hover:text-amber-600">Articoli</Link>
           </nav>
           <h1 className="font-oswald text-4xl md:text-5xl font-bold leading-[1.1] mb-4 text-navy">{a.titolo}</h1>
           <p className="text-sm text-gray-500 mb-8">
