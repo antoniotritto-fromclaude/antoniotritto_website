@@ -4,6 +4,10 @@
 /home/ / 301
 /news-2 /newsletter 301
 /news-2/ /newsletter 301
+# Vecchi articoli ripubblicati sul sito: vanno PRIMA delle regole generiche
+# qui sotto, perché Cloudflare applica la prima regola che corrisponde.
+/finanza/i-mercati-privati /articoli/mercati-privati 301
+/finanza/i-mercati-privati/ /articoli/mercati-privati 301
 /finanza /newsletter 301
 /finanza/ /newsletter 301
 /finanza/* /newsletter 301

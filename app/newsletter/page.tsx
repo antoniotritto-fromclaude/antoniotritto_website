@@ -2,6 +2,8 @@ import type { Metadata } from 'next';
 import Parser from 'rss-parser';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
+import Link from 'next/link';
+import { ARTICOLI } from '@/lib/articoli';
 import { Calendar, ExternalLink, ArrowRight } from 'lucide-react';
 
 type CustomItem = {
@@ -61,6 +63,35 @@ export default async function NewsletterPage() {
           </div>
         </div>
       </section>
+
+      {/* Approfondimenti pubblicati sul sito */}
+      {ARTICOLI.length > 0 && (
+        <section className="pt-24 bg-white">
+          <div className="max-w-7xl mx-auto px-6 lg:px-12">
+            <h2 className="font-oswald text-3xl md:text-4xl font-bold uppercase mb-10 tracking-tight text-navy">
+              Approfondimenti
+            </h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+              {ARTICOLI.map((a) => (
+                <Link
+                  key={a.slug}
+                  href={`/articoli/${a.slug}`}
+                  className="flex flex-col bg-white border border-gray-100 rounded-2xl p-8 shadow-sm hover:shadow-xl transition-all group"
+                >
+                  <h3 className="font-oswald text-2xl font-bold uppercase mb-4 text-navy group-hover:text-amber-500 transition-colors">
+                    {a.titolo}
+                  </h3>
+                  <p className="text-gray-600 text-sm leading-relaxed mb-8 font-light">{a.descrizione}</p>
+                  <span className="mt-auto inline-flex items-center gap-2 text-navy font-bold text-xs uppercase tracking-widest group-hover:text-amber-500 transition-colors">
+                    Leggi l&apos;articolo
+                    <ArrowRight className="w-4 h-4" />
+                  </span>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* Posts Grid */}
       <section className="py-24 bg-white">
