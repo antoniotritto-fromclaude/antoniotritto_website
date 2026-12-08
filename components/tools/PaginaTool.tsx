@@ -17,6 +17,12 @@ interface Props {
   descrizioneSeo: string;
   intro: React.ReactNode;
   domande: Domanda[];
+  /**
+   * Facoltativa: la domanda che le persone cercano davvero su Google (presa
+   * da Search Console, parola per parola). Viene mostrata come titolo subito
+   * sotto l'introduzione, con la risposta nelle prime due frasi.
+   */
+  domandaInEvidenza?: Domanda;
   children: React.ReactNode;
 }
 
@@ -29,8 +35,10 @@ export default function PaginaTool({
   descrizioneSeo,
   intro,
   domande,
+  domandaInEvidenza,
   children,
 }: Props) {
+  const tutteLeDomande = domandaInEvidenza ? [domandaInEvidenza, ...domande] : domande;
   const url = `${SITE_URL}/tools/${slug}`;
   const jsonLd = [
     {
@@ -58,7 +66,7 @@ export default function PaginaTool({
     {
       '@context': 'https://schema.org',
       '@type': 'FAQPage',
-      mainEntity: domande.map((d) => ({
+      mainEntity: tutteLeDomande.map((d) => ({
         '@type': 'Question',
         name: d.domanda,
         acceptedAnswer: { '@type': 'Answer', text: d.risposta },
@@ -93,6 +101,15 @@ export default function PaginaTool({
           <p className="text-xl md:text-2xl font-light text-gray-700 mb-8">{sottotitolo}</p>
           <div className="w-24 h-1 bg-amber-500 mb-8" />
           <div className="text-lg text-gray-700 leading-relaxed space-y-4 max-w-3xl">{intro}</div>
+
+          {domandaInEvidenza && (
+            <section className="mt-10 max-w-3xl border-l-4 border-amber-500 bg-[#f8f9fa] px-6 py-6 rounded-r-lg">
+              <h2 className="font-oswald text-2xl md:text-3xl font-bold text-navy mb-3 leading-snug">
+                {domandaInEvidenza.domanda}
+              </h2>
+              <p className="text-lg text-gray-700 leading-relaxed">{domandaInEvidenza.risposta}</p>
+            </section>
+          )}
         </div>
       </section>
 
@@ -108,7 +125,8 @@ export default function PaginaTool({
               {domande.map((d) => (
                 <details key={d.domanda} className="group py-5">
                   <summary className="cursor-pointer list-none flex justify-between items-start gap-4 font-bold text-navy text-lg">
-                    {d.domanda}
+                    {/* La domanda è un vero titolo (h3): Google la legge come intestazione della risposta. */}
+                    <h3 className="text-lg font-bold">{d.domanda}</h3>
                     <span className="text-amber-500 text-2xl leading-none group-open:rotate-45 transition-transform">
                       +
                     </span>

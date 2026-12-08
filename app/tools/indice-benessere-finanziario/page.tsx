@@ -2,10 +2,11 @@ import type { Metadata } from 'next';
 import PaginaTool, { type Domanda } from '@/components/tools/PaginaTool';
 import QuizBenessere from '@/components/tools/QuizBenessere';
 import { AltriTools, Avvertenza } from '@/components/tools/Campi';
+import { OG_IMAGES } from '@/lib/site';
 
 const TITOLO = 'Indice del benessere finanziario';
 const DESCRIZIONE =
-  'Test gratuito in 11 domande: misura il tuo benessere finanziario su previdenza, investimenti, immobiliare, protezione, passaggio generazionale e fiscalità, e ricevi un report personalizzato.';
+  'Test gratuito in 11 domande: misura il tuo benessere finanziario in 6 aree, dalla previdenza alla fiscalità, e ricevi un report personalizzato.';
 
 export const metadata: Metadata = {
   title: 'Indice del benessere finanziario: il test gratuito',
@@ -22,6 +23,7 @@ export const metadata: Metadata = {
     title: 'Indice del benessere finanziario | Antonio Tritto',
     description: DESCRIZIONE,
     url: '/tools/indice-benessere-finanziario',
+    images: OG_IMAGES,
   },
 };
 

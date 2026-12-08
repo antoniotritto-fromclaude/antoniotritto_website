@@ -2,10 +2,11 @@ import type { Metadata } from 'next';
 import PaginaTool, { type Domanda } from '@/components/tools/PaginaTool';
 import CalcolatoreDecumulo from '@/components/tools/CalcolatoreDecumulo';
 import { AltriTools, Avvertenza } from '@/components/tools/Campi';
+import { OG_IMAGES } from '@/lib/site';
 
 const TITOLO = 'Calcolatore piano di decumulo';
 const DESCRIZIONE =
-  'Scopri per quanti anni il tuo capitale può sostenere un prelievo annuo: inserisci capitale, rendimento e cifra da prelevare e guarda proiezione, tabella e grafico fino all’esaurimento.';
+  'Per quanti anni il tuo capitale può sostenere un prelievo annuo? Inserisci capitale, rendimento e cifra da prelevare: tabella e grafico gratuiti.';
 
 export const metadata: Metadata = {
   title: TITOLO,
@@ -22,6 +23,7 @@ export const metadata: Metadata = {
     title: `${TITOLO} | Antonio Tritto`,
     description: DESCRIZIONE,
     url: '/tools/piano-di-decumulo',
+    images: OG_IMAGES,
   },
 };
 

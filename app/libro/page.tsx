@@ -33,7 +33,7 @@ const temi = [
 
 export const metadata: Metadata = {
   title: 'Il libro Resilienza e Prosperità',
-  description: 'La strada verso il benessere finanziario degli imprenditori: rischi aziendali, pianificazione finanziaria, ottimizzazione fiscale, tutela patrimoniale e passaggio generazionale. Il libro di Antonio Tritto.',
+  description: 'Il libro di Antonio Tritto per imprenditori: rischi aziendali, pianificazione finanziaria, fiscalità, tutela del patrimonio e passaggio generazionale.',
   alternates: { canonical: '/libro' },
 };
 

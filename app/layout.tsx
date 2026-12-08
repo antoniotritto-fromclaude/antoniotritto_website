@@ -1,7 +1,7 @@
 import type {Metadata} from 'next';
 import localFont from 'next/font/local';
 import CookieConsent from '@/components/CookieConsent';
-import { SITE_URL } from '@/lib/site';
+import { OG_IMAGES, SITE_URL } from '@/lib/site';
 import './globals.css';
 
 const inter = localFont({
@@ -29,19 +29,12 @@ export const metadata: Metadata = {
     default: 'Private Banker e Consulente Finanziario a Bari | Antonio Tritto',
     template: '%s | Antonio Tritto',
   },
-  description: 'Private Banker Bari e Consulente Finanziario Bari: gestione patrimoniale, successione, fiscalità e mercati privati in Puglia. Primo colloquio gratuito.',
+  description: 'Private Banker e consulente finanziario a Bari: gestione patrimoniale, passaggio generazionale, fiscalità e mercati privati. Primo colloquio gratuito.',
   openGraph: {
     type: 'website',
     locale: 'it_IT',
     siteName: 'Antonio Tritto - Private Banker',
-    images: [
-      {
-        url: '/images/og-antonio-tritto.jpg',
-        width: 1200,
-        height: 630,
-        alt: 'Antonio Tritto - Private Banker',
-      },
-    ],
+    images: OG_IMAGES,
   },
   twitter: {
     card: 'summary_large_image',

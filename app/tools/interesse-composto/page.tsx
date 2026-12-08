@@ -3,10 +3,11 @@ import PaginaTool, { type Domanda } from '@/components/tools/PaginaTool';
 import CalcolatoreInteresse from '@/components/tools/CalcolatoreInteresse';
 import ConfrontoInflazione from '@/components/tools/ConfrontoInflazione';
 import { AltriTools, Avvertenza } from '@/components/tools/Campi';
+import { OG_IMAGES } from '@/lib/site';
 
 const TITOLO = 'Calcolatore interesse composto e PAC';
 const DESCRIZIONE =
-  'Calcola quanto può valere il tuo investimento nel tempo con l’interesse composto e un piano di accumulo (PAC): deposito iniziale, versamenti periodici, tabella e grafico anno per anno.';
+  'Calcola quanto può valere il tuo investimento con l’interesse composto e un PAC: versamenti periodici, tabella e grafico anno per anno. Gratis.';
 
 export const metadata: Metadata = {
   title: TITOLO,
@@ -25,6 +26,7 @@ export const metadata: Metadata = {
     title: `${TITOLO} | Antonio Tritto`,
     description: DESCRIZIONE,
     url: '/tools/interesse-composto',
+    images: OG_IMAGES,
   },
 };
 

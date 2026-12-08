@@ -7,7 +7,7 @@ import Footer from '@/components/Footer';
 export const metadata: Metadata = {
   title: 'Tools: test e calcolatori finanziari gratuiti',
   description:
-    'Strumenti finanziari gratuiti di Antonio Tritto: test dell’indice del benessere finanziario, calcolatore di interesse composto e PAC, piano di decumulo. Numeri chiari e grafici per capire come lavora il tuo denaro.',
+    'Test e calcolatori finanziari gratuiti: indice del benessere finanziario, interesse composto e PAC, piano di decumulo. Numeri chiari e grafici.',
   alternates: { canonical: '/tools' },
 };
 
