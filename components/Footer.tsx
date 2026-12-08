@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import { Linkedin, Youtube, Instagram, Mail, Phone, MessageCircle } from 'lucide-react';
+import { Linkedin, Youtube, Instagram, Mail, Phone, MessageCircle, MapPin } from 'lucide-react';
+import { UFFICI } from '@/lib/site';
 
 export default function Footer() {
   return (
@@ -56,6 +57,16 @@ export default function Footer() {
             <p className="text-gray-400 text-sm leading-relaxed max-w-xs text-justify hyphens-auto">
               Consulenza finanziaria e gestione patrimoniale d&apos;eccellenza. Proteggi il tuo futuro con un partner di fiducia.
             </p>
+            <address className="not-italic mt-6 space-y-3 text-sm text-gray-300">
+              {UFFICI.map((u) => (
+                <p key={u.citta} className="flex items-start gap-2 justify-center md:justify-start">
+                  <MapPin className="w-4 h-4 mt-0.5 text-amber-500 shrink-0" aria-hidden="true" />
+                  <span>
+                    {u.via} &ndash; {u.citta}
+                  </span>
+                </p>
+              ))}
+            </address>
           </div>
 
           {/* Social Icons */}

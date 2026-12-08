@@ -14,3 +14,9 @@ export const OG_IMAGES = [
     alt: 'Antonio Tritto - Private Banker',
   },
 ];
+
+// Gli uffici di Antonio: usati nel footer e nei dati strutturati della home.
+export const UFFICI = [
+  { citta: 'Bari', via: 'Via Antonio Beatillo, 40', regione: 'Puglia' },
+  { citta: 'Milano', via: 'Via Ferdinando Cusani, 4', regione: 'Lombardia' },
+];

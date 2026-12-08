@@ -8,7 +8,7 @@ import PrivateBankingServices from '@/components/PrivateBankingServices';
 import About from '@/components/About';
 import Footer from '@/components/Footer';
 import JsonLd from '@/components/JsonLd';
-import { SITE_URL } from '@/lib/site';
+import { SITE_URL, UFFICI } from '@/lib/site';
 
 export const metadata: Metadata = {
   alternates: { canonical: '/' },
@@ -20,16 +20,17 @@ const personJsonLd = {
   name: 'Antonio Tritto',
   jobTitle: 'Private Banker',
   description: "Private Banker e Consulente Finanziario a Bari e in Puglia, esperto nella gestione patrimoniale e nell'ottimizzazione fiscale.",
-  workLocation: {
+  workLocation: UFFICI.map((u) => ({
     '@type': 'Place',
-    name: 'Bari',
+    name: `Ufficio di ${u.citta}`,
     address: {
       '@type': 'PostalAddress',
-      addressLocality: 'Bari',
-      addressRegion: 'Puglia',
+      streetAddress: u.via,
+      addressLocality: u.citta,
+      addressRegion: u.regione,
       addressCountry: 'IT',
     },
-  },
+  })),
   url: SITE_URL,
   image: `${SITE_URL}/images/antonio-tritto.jpg`,
   knowsAbout: [
