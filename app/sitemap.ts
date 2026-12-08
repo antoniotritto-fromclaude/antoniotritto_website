@@ -1,5 +1,6 @@
 import type { MetadataRoute } from 'next';
 import { SITE_URL } from '@/lib/site';
+import { ARTICOLI } from '@/lib/articoli';
 
 export const dynamic = 'force-static';
 
@@ -15,5 +16,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/tools/piano-di-decumulo` },
     { url: `${SITE_URL}/privacy-policy` },
     { url: `${SITE_URL}/cookie-policy` },
+    ...ARTICOLI.map((a) => ({ url: `${SITE_URL}/articoli/${a.slug}`, lastModified: a.aggiornato ?? a.data })),
   ];
 }
